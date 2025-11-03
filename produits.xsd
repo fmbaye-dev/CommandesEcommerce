@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="produits">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="produit" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <!-- !element produit-->
+                        <xs:sequence>
+                            <!-- *element reference produit-->
+                            <xs:element name="reference_produit">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:pattern value="PROD-[a-zA-Z0-9]{5}"></xs:pattern>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <!-- *fin element reference produit-->
+
+                            <!-- *element nom produit-->
+                            <xs:element name="nom">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:minLength value="5"></xs:minLength>
+                                        <xs:maxLength value="100"></xs:maxLength>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <!-- *fin element nom produit-->
+
+                            <!-- *element description-->
+                            <xs:element name="description" minOccurs="0">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:maxLength value="500"></xs:maxLength>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <!-- *fin element description-->
+
+                            <!-- *element prix-->
+                            <xs:element name="prix">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:decimal">
+                                        <xs:minInclusive value="100"></xs:minInclusive>
+                                        <xs:maxInclusive value="10000000"></xs:maxInclusive>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <!-- *fin element prix-->
+
+                            <!-- *element stock-->
+                            <xs:element name="stock">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:integer">
+                                        <xs:minInclusive value="0"></xs:minInclusive>
+                                        <xs:maxInclusive value="1000"></xs:maxInclusive>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <!-- *fin element stock-->
+
+                            <!-- *element categorie-->
+                            <xs:element name="categorie">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:enumeration value="Smartphone"></xs:enumeration>
+                                        <xs:enumeration value="Ordinateur"></xs:enumeration>
+                                        <xs:enumeration value="Tablette"></xs:enumeration>
+                                        <xs:enumeration value="Accessoire"></xs:enumeration>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <!-- *fin element categorie-->
+
+                            <!-- *element marque-->
+                            <xs:element name="marque" type="xs:string"></xs:element>
+                        </xs:sequence>
+                        <!-- !fin element produit-->
+
+                        <!-- ?les attribut de produit-->
+                        <xs:attribute name="promo" type="xs:boolean" use="required"></xs:attribute>
+                        <xs:attribute name="nouveaute" type="xs:boolean" use="required"></xs:attribute>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

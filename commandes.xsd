@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="commandes">
+        <xs:complexType>
+            <xs:sequence>
+                <!-- !element commande-->
+                <xs:element name="commande" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+
+                            <!-- *element num commande-->
+                            <xs:element name="numero_commande">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:pattern value="CMD-YYYYMMDD-[0-9]{4}"></xs:pattern>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <!-- *fin element num commande-->
+
+                            <!-- *element id client-->
+                            <xs:element name="id_client">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:pattern value="CLI-[a-zA-Z0-9]{6}"></xs:pattern>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <!-- *fin element id client-->
+
+                            <!-- *element date commande-->
+                            <xs:element name="date_commande" type="xs:dateTime"></xs:element>
+
+                            <!-- *element ligne commande-->
+                            <xs:element name="lignes_commande">
+                                <xs:complexType>
+                                    <!-- ?element ligne commande-->
+                                    <xs:sequence>
+                                        <xs:element name="ligne_commande" minOccurs="1"
+                                            maxOccurs="20">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <!-- *element reference produit-->
+                                                    <xs:element name="reference_produit">
+                                                        <xs:simpleType>
+                                                            <xs:restriction base="xs:string">
+                                                                <xs:pattern
+                                                                    value="PROD-[a-zA-Z0-9]{5}"></xs:pattern>
+                                                            </xs:restriction>
+                                                        </xs:simpleType>
+                                                    </xs:element>
+                                                    <!-- *fin element reference produit-->
+
+                                                    <!-- *element quantite-->
+                                                    <xs:element name="quantite">
+                                                        <xs:simpleType>
+                                                            <xs:restriction base="xs:integer">
+                                                                <xs:minInclusive value="1"></xs:minInclusive>
+                                                                <xs:maxInclusive value="10"></xs:maxInclusive>
+                                                            </xs:restriction>
+                                                        </xs:simpleType>
+                                                    </xs:element>
+                                                    <!-- *fin element quantite-->
+
+                                                    <!-- *element prix unitaire-->
+                                                    <xs:element name="prix_unitaire"
+                                                        type="xs:decimal"></xs:element>
+                                                </xs:sequence>
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                    <!-- ?fin element ligne commande-->
+                                </xs:complexType>
+                            </xs:element>
+                            <!-- *fin element ligne commande-->
+
+                            <!-- *element mode paiement-->
+                            <xs:element name="mode_paiement">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:enumeration value="CarteBancaire"></xs:enumeration>
+                                        <xs:enumeration value="MobileMoney"></xs:enumeration>
+                                        <xs:enumeration value="Especes"></xs:enumeration>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <!-- *fin element mode paiement-->
+
+                            <!-- *element statut-->
+                            <xs:element name="statut">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:enumeration value="EnAttente"></xs:enumeration>
+                                        <xs:enumeration value="Validee"></xs:enumeration>
+                                        <xs:enumeration value="Expedie"></xs:enumeration>
+                                        <xs:enumeration value="Livree"></xs:enumeration>
+                                        <xs:enumeration value="Annulee"></xs:enumeration>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <!-- *fin element statut-->
+
+                            <!-- *element adresse de livraison-->
+                            <xs:element name="adresse_livraison" type="xs:string"></xs:element>
+
+                            <!-- *element frais livraison-->
+                            <xs:element name="frais_livraison" type="xs:decimal"></xs:element>
+
+                            <!-- *element total-->
+                            <xs:element name="total" type="xs:decimal"></xs:element>
+
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                <!-- !fin element commande-->
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

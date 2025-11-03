@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<produits xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="produits.xsd">
+    <produit promo="true" nouveaute="true">
+        <reference_produit>PROD-00001</reference_produit>
+        <nom>Samsumg Galaxy S24</nom>
+        <description>Smartphone 5G avec ecran AMOLED 6.2 pouces et triple camera</description>
+        <prix>550000</prix>
+        <stock>25</stock>
+        <categorie>Smartphone</categorie>
+        <marque>Samsung</marque>
+    </produit>
+
+    <produit promo="false" nouveaute="true">
+        <reference_produit>PROD-00002</reference_produit>
+        <nom>iPhone 15 pro</nom>
+        <description>iPhone derniere generation avec puce A17 et ecran 120Hz </description>
+        <prix>890000</prix>
+        <stock>10</stock>
+        <categorie>Smartphone</categorie>
+        <marque>Apple</marque>
+    </produit>
+
+    <produit promo="false" nouveaute="false">
+        <reference_produit>PROD-00003</reference_produit>
+        <nom>HP Pavillon 15</nom>
+        <description>Ordinateur portable 15 pouces, 8 Go RAM, SSD 512 Go</description>
+        <prix>450000</prix>
+        <stock>15</stock>
+        <categorie>Ordinateur</categorie>
+        <marque>HP</marque>
+    </produit>
+
+    <produit promo="true" nouveaute="false">
+        <reference_produit>PROD-00004</reference_produit>
+        <nom>Del XPS 13</nom>
+        <description>Ultrabook compact avec processeur Intel i7 et ecran tactile</description>
+        <prix>480000</prix>
+        <stock>8</stock>
+        <categorie>Ordinateur</categorie>
+        <marque>Dell</marque>
+    </produit>
+
+    <produit promo="true" nouveaute="true">
+        <reference_produit>PROD-00005</reference_produit>
+        <nom>iPad Air 5</nom>
+        <description>Tablette Apple 10.9 pouces avec puce M1 et support Apple Pencil</description>
+        <prix>600000</prix>
+        <stock>18</stock>
+        <categorie>Tablette</categorie>
+        <marque>Apple</marque>
+    </produit>
+
+    <produit promo="true" nouveaute="true">
+        <reference_produit>PROD-00006</reference_produit>
+        <nom>Samsumg Galaxy Tab S9</nom>
+        <description>Tablette Android premium avec ecran AMOLED et S Pen inclus</description>
+        <prix>720000</prix>
+        <stock>12</stock>
+        <categorie>Tablette</categorie>
+        <marque>Samsung</marque>
+    </produit>
+
+    <produit promo="true" nouveaute="false">
+        <reference_produit>PROD-00007</reference_produit>
+        <nom>AirPods Pro 2</nom>
+        <description>Ecouteur sans fil avec reduction active du bruit et boitier MagSafe</description>
+        <prix>250000</prix>
+        <stock>40</stock>
+        <categorie>Accessoire</categorie>
+        <marque>Apple</marque>
+    </produit>
+
+    <produit promo="false" nouveaute="false">
+        <reference_produit>PROD-00008</reference_produit>
+        <nom>Clavier Logitech MX Keys</nom>
+        <description>Clavier sans fil retroeclaire compatible PC et Mac</description>
+        <prix>85000</prix>
+        <stock>30</stock>
+        <categorie>Accessoire</categorie>
+        <marque>Logitech</marque>
+    </produit>
+
+    <produit promo="true" nouveaute="false">
+        <reference_produit>PROD-00009</reference_produit>
+        <nom>Disque SSD Samsung EVO 1To</nom>
+        <description>SSD rapide pour ordinateurs portables et fixes</description>
+        <prix>95000</prix>
+        <stock>50</stock>
+        <categorie>Accessoire</categorie>
+        <marque>Samsung</marque>
+    </produit>
+
+    <produit promo="false" nouveaute="true">
+        <reference_produit>PROD-00010</reference_produit>
+        <nom>Casque Sony WH-1000XM5</nom>
+        <description>Casque Bluetooth a reduction de bruit active, autonomie 30h</description>
+        <prix>300000</prix>
+        <stock>20</stock>
+        <categorie>Accessoire</categorie>
+        <marque>Sony</marque>
+    </produit>
+
+</produits>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<commandes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="ecommerce.xsd">
+
+    <commande>
+        <numero_commande>CMD-YYYYMMDD-0001</numero_commande>
+        <id_client>CLI-000001</id_client>
+        <date_commande>2025-10-23T09:45:00</date_commande>
+
+        <lignes_commande>
+            <ligne_commande>
+                <reference_produit>PROD-00001</reference_produit>
+                <quantite>1</quantite>
+                <prix_unitaire>550000</prix_unitaire>
+            </ligne_commande>
+
+            <ligne_commande>
+                <reference_produit>PROD-00007</reference_produit>
+                <quantite>2</quantite>
+                <prix_unitaire>250000</prix_unitaire>
+            </ligne_commande>
+        </lignes_commande>
+
+        <mode_paiement>MobileMoney</mode_paiement>
+        <statut>Validee</statut>
+        <adresse_livraison>Rue 12, Medina, Dakar</adresse_livraison>
+        <frais_livraison>2000</frais_livraison>
+        <total>1052000</total>
+    </commande>
+
+    <commande>
+        <numero_commande>CMD-YYYYMMDD-0002</numero_commande>
+        <id_client>CLI-000003</id_client>
+        <date_commande>2025-10-23T11:20:00</date_commande>
+
+        <lignes_commande>
+            <ligne_commande>
+                <reference_produit>PROD-00003</reference_produit>
+                <quantite>2</quantite>
+                <prix_unitaire>450000</prix_unitaire>
+            </ligne_commande>
+
+            <ligne_commande>
+                <reference_produit>PROD-00009</reference_produit>
+                <quantite>3</quantite>
+                <prix_unitaire>95000</prix_unitaire>
+            </ligne_commande>
+        </lignes_commande>
+
+        <mode_paiement>CarteBancaire</mode_paiement>
+        <statut>Expedie</statut>
+        <adresse_livraison>Avenue Cheikh Anta Diop, Point E, Dakar</adresse_livraison>
+        <frais_livraison>3000</frais_livraison>
+        <total>1185000</total>
+    </commande>
+
+    <commande>
+        <numero_commande>CMD-YYYYMMDD-0003</numero_commande>
+        <id_client>CLI-000005</id_client>
+        <date_commande>2025-10-23T15:10:00</date_commande>
+
+        <lignes_commande>
+            <ligne_commande>
+                <reference_produit>PROD-00004</reference_produit>
+                <quantite>1</quantite>
+                <prix_unitaire>980000</prix_unitaire>
+            </ligne_commande>
+
+            <ligne_commande>
+                <reference_produit>PROD-00010</reference_produit>
+                <quantite>2</quantite>
+                <prix_unitaire>300000</prix_unitaire>
+            </ligne_commande>
+
+            <ligne_commande>
+                <reference_produit>PROD-00008</reference_produit>
+                <quantite>3</quantite>
+                <prix_unitaire>85000</prix_unitaire>
+            </ligne_commande>
+        </lignes_commande>
+
+        <mode_paiement>Especes</mode_paiement>
+        <statut>Livree</statut>
+        <adresse_livraison>Rue MZ68, Mermoz, Dakar</adresse_livraison>
+        <frais_livraison>4000</frais_livraison>
+        <total>1835000</total>
+    </commande>
+</commandes>

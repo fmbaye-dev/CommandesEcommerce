@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<clients xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="ecommerce.xsd">
+
+    <client>
+        <id_client>CLI-000001</id_client>
+        <nom_complet>Fatou Gaye Mbaye</nom_complet>
+        <email>fatou.mbaye@exemple.com</email>
+        <telephone>+221 77 123 45 67</telephone>
+        <adresse>
+            <rue>Rue 10</rue>
+            <ville>Dakar</ville>
+            <quartier>Mermoz</quartier>
+            <code_postal>10000</code_postal>
+        </adresse>
+        <type> Particulier</type>
+    </client>
+
+    <client>
+        <id_client>CLI-000002</id_client>
+        <nom_complet>Aziz Fall</nom_complet>
+        <email>aziz.fall@exemple.com</email>
+        <telephone>+221 78 456 12 34</telephone>
+        <adresse>
+            <rue>Avenue Blaise Diagne</rue>
+            <ville>Thies</ville>
+            <quartier>Grand Standing</quartier>
+        </adresse>
+        <type> Particulier</type>
+    </client>
+
+    <client>
+        <id_client>CLI-000003</id_client>
+        <nom_complet>TechZone SARL</nom_complet>
+        <email>contact@techzone.sn</email>
+        <telephone>+221 33 800 22 11</telephone>
+        <adresse>
+            <rue>Avenue Cheikh Anta Diop</rue>
+            <ville>Dakar</ville>
+            <quartier>Point E</quartier>
+        </adresse>
+        <type>Entreprise</type>
+    </client>
+
+    <client>
+        <id_client>CLI-000004</id_client>
+        <nom_complet>Awa Ndiaye</nom_complet>
+        <email>awa.ndiaye@exemple.com</email>
+        <telephone>+221 76 345 67 89</telephone>
+        <adresse>
+            <rue>Rue des Ecoles</rue>
+            <ville>Saint-Louis</ville>
+            <quartier>Nord</quartier>
+        </adresse>
+        <type> Particulier</type>
+    </client>
+
+    <client>
+        <id_client>CLI-000005</id_client>
+        <nom_complet>SenTech Group</nom_complet>
+        <email>info@techgroup.sn</email>
+        <telephone>+221 33 900 44 55</telephone>
+        <adresse>
+            <rue>Zone Industrielle</rue>
+            <ville>Diamniadio</ville>
+            <quartier>Zone 3</quartier>
+            <code_postal>15000</code_postal>
+        </adresse>
+        <type>Entreprise</type>
+    </client>
+
+</clients>

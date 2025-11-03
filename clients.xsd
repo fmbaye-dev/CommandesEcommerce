@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="clients">
+        <xs:complexType>
+            <xs:sequence>
+                <!-- !element client-->
+                <xs:element name="client" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="id_client">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:pattern value="CLI-[a-zA-Z0-9]{6}"></xs:pattern>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <!-- *fin element id client-->
+
+                            <!-- *element nom-->
+                            <xs:element name="nom_complet" type="xs:string"></xs:element>
+
+                            <!-- *element email-->
+                            <xs:element name="email">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:pattern
+                                            value="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-z]{2,4}"></xs:pattern>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <!-- *fin element email-->
+
+                            <!-- *element telephone-->
+                            <xs:element name="telephone">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:pattern
+                                            value="\+221 [37][0-9] [0-9]{3} [0-9]{2} [0-9]{2}"></xs:pattern>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <!-- *fin element telephone-->
+
+                            <!-- *element adresse-->
+                            <xs:element name="adresse">
+                                <xs:complexType>
+                                    <!-- ?sous elements adresse-->
+                                    <xs:sequence>
+                                        <!-- *element rue-->
+                                        <xs:element name="rue" type="xs:string"></xs:element>
+
+                                        <!-- *element ville-->
+                                        <xs:element name="ville" type="xs:string"></xs:element>
+
+                                        <!-- *element quartier-->
+                                        <xs:element name="quartier"></xs:element>
+
+                                        <!-- *element code postal-->
+                                        <xs:element name="code_postal" type="xs:integer"
+                                            minOccurs="0"></xs:element>
+                                    </xs:sequence>
+                                    <!-- ?fin sous elements adresse-->
+                                </xs:complexType>
+                            </xs:element>
+                            <!-- *fin element adresse-->
+
+                            <!-- *element type-->
+                            <xs:element name="type">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:enumeration value=" Particulier"></xs:enumeration>
+                                        <xs:enumeration value="Entreprise"></xs:enumeration>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+                            <!-- *fin element type-->
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                <!-- !fin element client-->
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
