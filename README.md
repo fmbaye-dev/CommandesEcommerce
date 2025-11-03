@@ -2,7 +2,7 @@
 
 ## Description du projet
 Ce projet a pour objectif de concevoir un système XML/XSD complet et structuré pour la gestion d’une boutique en ligne spécialisée dans la vente de produits électroniques. 
-Le système permet de gérer les *produits, les **clients* et les *commandes* de manière normalisée à l’aide de schémas XML.
+Le système permet de gérer les **produits**, les **clients** et les **commandes** de manière normalisée à l’aide de schémas XML.
 
 Le schéma principal (ecommerce.xsd) importe plusieurs schémas secondaires : 
 produits.xsd, clients.xsd et commandes.xsd.
@@ -26,7 +26,7 @@ produits.xsd, clients.xsd et commandes.xsd.
 
 | Fichier XSD   | Rôle                                                              | Inclus dans   |
 |-------------- |-------------------------------------------------------------------|---------------|
-| ecommerce.xsd | Schéma principal, racine du système                               |       —       |
+| ecommerce.xsd | Schéma principal, racine du système                               |      —        |
 | produits.xsd  | Définit les éléments et contraintes liés aux produits             | ecommerce.xsd |
 | clients.xsd   | Définit la structure et les types des clients                     | ecommerce.xsd |
 | commandes.xsd | Définit les commandes et leurs relations avec produits et clients | ecommerce.xsd |
@@ -80,6 +80,3 @@ Les schémas secondaires sont référencés dans ecommerce.xsd à l’aide de <x
 ## Auteur
 - Fatou Gaye Mbaye
 Projet académique : Conception d’un système XML/XSD pour une boutique en ligne 
-# SystemeCommandesEcommerce
-# CommandesEcommerce
-# CommandesEcommerce
