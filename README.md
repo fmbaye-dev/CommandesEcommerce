@@ -79,4 +79,5 @@ Les schémas secondaires sont référencés dans ecommerce.xsd à l’aide de <x
 
 ## Auteur
 - Fatou Gaye Mbaye
-Projet académique : Conception d’un système XML/XSD pour une boutique en ligne 
+- Projet académique : Conception d’un système XML/XSD pour une boutique en ligne
+- Developpement Backend
